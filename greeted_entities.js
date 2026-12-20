@@ -2,14 +2,12 @@
 // number of releases that greet them, and their website.
 const greetedEntities = [
     // Website still missing. Add it behind the number, like in the entries further down.
-    ["#mod_shrine", 9],
     ["#3dsdev", 2],
     ["violet", 2],
     ["#lsc", 1],
     ["#ocs crew", 1],
     ["basticé", 1],
     ["bkub", 1],
-    ["h0fmann", 1],
     ["kattywampus", 1],
     ["madbr", 1],
     ["nobody", 1],
@@ -28,6 +26,7 @@ const greetedEntities = [
     ["Alcatraz", 15, "https://web.archive.org/web/20220329174351/https://alcatraz.untergrund.net/"],
     ["Titan", 15, "https://titandemo.org/"],
     ["RNO", 11, "http://www.po-rno.fi/"],
+    ["#mod_shrine", 9, "https://sites.google.com/site/modshrinewiki/the-mod_shrine-internet-web-site"],
     ["Poo-Brain", 8, "https://web.archive.org/web/20241202154548/https://www.poo-brain.horse/"],
     ["Rabenauge", 8, "https://www.pouet.net/groups.php?which=4778"],
     ["T$", 8, "https://www.deinmeister.de/"],
@@ -115,6 +114,7 @@ const greetedEntities = [
     ["Future Crew", 1, "https://www.pouet.net/groups.php?which=51"],
     ["Ghostown", 1, "https://www.pouet.net/groups.php?which=10931"],
     ["grz", 1, "https://www.onirom.fr/"],
+    ["h0ffman", 1, "https://hoffman.home.blog/"],
     ["halcy", 1, "https://halcy.de/"],
     ["Hornet", 1, "https://hornet.org/"],
     ["Illest", 1, "https://demozoo.org/groups/34815/"],
