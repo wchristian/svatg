@@ -45,7 +45,7 @@
             <div>
             <div class="lower">
             <div class="linkcont">
-                <a class="threelink" href="https://aka-san.halcy.de/evoke2023/raccoons%20ate%20my%20ticket.zip"><span>binary</br>3DS</span></a>
+                <a class="threelink" href="https://aka-san.halcy.de/evoke2023/raccoons%20ate%20my%20ticket.zip"><span>binary<br/>3DS</span></a>
                 <a class="threelink" href="https://www.pouet.net/prod.php?which=94717"><span>pouet</span></a>
                 <a class="threelink" href="https://www.youtube.com/watch?v=9F15-T_SRqI"><span>video</span></a>
             </div>
@@ -88,7 +88,7 @@
             <div>
             <div class="lower">
             <div class="linkcont">
-                <a class="fourlink" href="https://aka-san.halcy.de/nordlicht2022/svatg-nordlicht22-hotelnordlicht-upload.zip"><span>binary</br>3DS</span></a>
+                <a class="fourlink" href="https://aka-san.halcy.de/nordlicht2022/svatg-nordlicht22-hotelnordlicht-upload.zip"><span>binary<br/>3DS</span></a>
                 <a class="fourlink" href="https://www.pouet.net/prod.php?which=92362"><span>pouet</span></a>
                 <a class="fourlink" href="https://www.youtube.com/watch?v=WQu18AeJMz8"><span>video</span></a>
                 <a class="fourlink" href="https://www.youtube.com/watch?v=E9WBbTszquY"><span>video<br/>3D<br/>youtube</span></a>
@@ -193,7 +193,7 @@
             <div>
             <div class="lower">
             <div class="linkcont">
-                <a class="threelink" href="https://files.scene.org/view/parties/2020/revision20/wild/k2%2Bpsk%2Bsvatg-ups.zip"><span>binar<br/>NDS</span></a>
+                <a class="threelink" href="https://files.scene.org/view/parties/2020/revision20/wild/k2%2Bpsk%2Bsvatg-ups.zip"><span>binary<br/>NDS</span></a>
                 <a class="threelink" href="https://www.pouet.net/prod.php?which=85275"><span>pouet</span></a>
                 <a class="threelink" href="https://www.youtube.com/watch?v=8GGo5Ph04go"><span>video</span></a>
             </div>
@@ -226,7 +226,7 @@
             <div>
             <div class="lower">
             <div class="linkcont">
-                <a class="threelink" href="http://aka-san.halcy.de/nordlicht2019/Ü.zip"><span>binary<br/>win</br>x64</span></a>
+                <a class="threelink" href="http://aka-san.halcy.de/nordlicht2019/Ü.zip"><span>binary<br/>win<br/>x64</span></a>
                 <a class="threelink" href="http://www.pouet.net/prod.php?which=82159"><span>pouet</span></a>
                 <a class="threelink" href="https://www.youtube.com/watch?v=80RtPSGTnA4"><span>video</span></a>
             </div>
