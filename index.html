@@ -222,6 +222,19 @@
                 color:#000000;
             }
         }
+        /* Use bigger text on phones, because they shrink the page to their width. */
+        @media (pointer: coarse) {
+            #releases tr td h3 {
+                font-size: 20px;
+            }
+            #releases tr td .lower {
+                font-size: 18px;
+                line-height: 1.2;
+            }
+            div.linkcont a span {
+                padding-top:2px;
+            }
+        }
     </style>
     <script>
         var pointerType;
