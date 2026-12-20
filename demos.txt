@@ -3,6 +3,15 @@
 # You can add comments if you want to.
 # To update: perl rebuild.pl < demos.txt
 
+~Intro|raccmarcher|00105047.jpg|https://www.pouet.net/prod.php?which=105047
+https://aka-san.halcy.de/limelight2025/raccmarcher.exe binary<br/>pc<br/>win
+https://www.pouet.net/prod.php?which=105047 pouet
+
+~Demo|Immaterial|00096603.jpg|https://www.pouet.net/prod.php?which=96603
+https://aka-san.halcy.de/revision24/immaterial_partyver_fixed.zip binary<br/>Wii U
+https://www.pouet.net/prod.php?which=96603 pouet
+https://www.youtube.com/watch?v=NNnzqjDbnKI video
+
 ~Intro|haus|00095228.jpg|https://www.pouet.net/prod.php?which=95228
 https://aka-san.halcy.de/deadline23/deadline23.3dsx binary<br/>3DS
 https://www.pouet.net/prod.php?which=95228 pouet
