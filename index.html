@@ -137,9 +137,6 @@
             height: 140px;
             z-index:2;
         }
-        #releases tr td .upper:hover {
-            z-index:0;
-        }
         #releases tr td .lower {
             display:block;
             margin:0;
@@ -151,12 +148,6 @@
             z-index:1;
             height: 140px;
             font-size: 12pt;        
-        }
-        #releases tr td .lower:hover {
-            z-index:3;
-        }
-        #releases tr td .lower:hover + .upper h3 {
-            visibility: hidden;
         }
         div.imagecont {
             position:relative;
@@ -187,10 +178,6 @@
             display:inline-block;
             padding-top:3%;
         }
-        div.linkcont a:hover {
-            background:#FFFFFF;
-            color:#000000;
-        }
         a.twolink {
             width:50%;
         }
@@ -209,7 +196,54 @@
             height:50%;
             width:88px;
         }
+        #releases tr td.flipped .upper {
+            z-index:0;
+        }
+        #releases tr td.flipped .lower {
+            z-index:3;
+        }
+        #releases tr td.flipped .upper h3 {
+            visibility: hidden;
+        }
+        /* Only react to hovering where there is a mouse, because phones treat a
+           tap as hovering, too, and then follow the link that it uncovers. */
+        @media (hover: hover) {
+            #releases tr td .upper:hover {
+                z-index:0;
+            }
+            #releases tr td .lower:hover {
+                z-index:3;
+            }
+            #releases tr td .lower:hover + .upper h3 {
+                visibility: hidden;
+            }
+            div.linkcont a:hover {
+                background:#FFFFFF;
+                color:#000000;
+            }
+        }
     </style>
+    <script>
+        var pointerType;
+        document.addEventListener("pointerdown", function (event) {
+            pointerType = event.pointerType;
+        });
+        document.addEventListener("click", flipTappedTile);
+
+        function flipTappedTile(event) {
+            if (pointerType !== "touch") return;
+
+            var tappedTile = event.target.closest("td.full");
+            var flippedTile = document.querySelector("td.flipped");
+            if (tappedTile && tappedTile === flippedTile) return;
+
+            if (flippedTile) flippedTile.classList.remove("flipped");
+            if (!tappedTile) return;
+
+            tappedTile.classList.add("flipped");
+            event.preventDefault();
+        }
+    </script>
 </head>
 
 <body>
