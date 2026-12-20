@@ -3,7 +3,10 @@
     <div id="push"></div>
     </div>
     <div id="footer">
-    <pre>GREETINGS TO <a href="/">ELITE</a><br><a href="https://icosahedron.website/@AMIGAAAAAAA">FUCKINGS</a> TO <a href="http://www.golamers.com/">LAMERS</a></pre>
+    <div id="greetingsline">
+    <div id="greetings" hidden="hidden"></div>
+    <pre>GREETINGS TO <a id="elite" href="/">ELITE</a><br><a href="https://icosahedron.website/@AMIGAAAAAAA">FUCKINGS</a> TO <a href="http://www.golamers.com/">LAMERS</a></pre>
+    </div>
 
     <div style="font-size:12px;"><a href="https://web.archive.org/web/20240522050256/http://codepad.org/qJLklltO"><pre>main(x,y,n){for(y=15;y&gt;-x;puts(""),y-=2)for(x=-x;x&lt;13;x++)n=x*x+y*y-99,putchar(" +"[n*n*n-x*x*y*y*y*20&lt;3]);}</pre></a></div>
     
