@@ -12,7 +12,7 @@ my @link_classes = ("twolink", "threelink", "fourlink", "fivelink");
 my @types = ("Demo", "Intro", "Game");
 
 # Temporary file file handle
-open my $temp_file, ">", "demos_center.txt";
+open my $temp_file, ">", "demos_center.txt" or die "Can't write demos_center.txt: $!\n";
 
 # Single prod HTML printer
 sub output_single_prod {
@@ -96,6 +96,7 @@ push @{$prods{lc($type)}}, \@prod;
 # Figure out which category has the most entries
 my @prod_counts = map{scalar @{$prods{lc($_)}}} @types;
 my $max_prod_counter = (sort { $b <=> $a } @prod_counts)[0];
+die "No prods found. Usage: perl rebuild.pl < demos.txt\n" if !$max_prod_counter;
 
 # Print new web sight center
 my $type_counter = -1;
