@@ -4,7 +4,14 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <title>Saint Vincent and the Grenadines</title>
+    <title>SVatG – Saint Vincent and the Grenadines (Demogroup)</title>
+    <meta name="description" content="Demos, intros and games by the demogroup SVatG." />
+    <meta property="og:title" content="SVatG – Saint Vincent and the Grenadines" />
+    <meta property="og:description" content="Demos, intros and games by the demogroup SVatG." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://demoscene.vc/" />
+    <meta property="og:image" content="https://demoscene.vc/logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="shortcut icon" href="/favicon.ico" />
     <style>
         * {
